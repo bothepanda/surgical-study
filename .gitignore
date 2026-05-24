@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables — NEVER commit API keys
+.env
+.env.local
+.env.*.local
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+
+# macOS app bundle (local desktop build)
+SurgicalStudy.app/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Vite cache
+.vite/
